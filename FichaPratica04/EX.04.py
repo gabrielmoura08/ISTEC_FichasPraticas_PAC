@@ -26,7 +26,7 @@ while repertir == "s":
         div = num1 / num2
         print(f"{div}")
 
-    repertir = input("Deseja continuar? (introduza s/n): ")
+    repertir = input("Deseja continuar? (introduza s/n): ") 
 
 
 

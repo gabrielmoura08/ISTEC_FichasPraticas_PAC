@@ -2,7 +2,7 @@ print("_____FP 04 | EX 2_____")
 
 soma = 0
 
-for i in range(11,51):
+for i in range(11,52):
     if i % 2 == 1:
         print(i)
 

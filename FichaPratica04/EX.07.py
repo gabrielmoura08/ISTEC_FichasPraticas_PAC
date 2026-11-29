@@ -17,3 +17,4 @@ if divisores == 2:
 
 else:
     print("O número não é primo")
+

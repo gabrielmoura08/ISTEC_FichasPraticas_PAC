@@ -28,4 +28,3 @@ while opcao != 4:
     opcao = int(input("Insira a Opção: "))
 
 print("Sair")
-
