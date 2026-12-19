@@ -9,3 +9,4 @@ for i in range (0,10):
 # Imprimir a lista
 
 print(lista)
+
